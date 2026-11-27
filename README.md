@@ -1,6 +1,6 @@
 # Hey, I'm Sumeet 👋
 
-**Software Engineer · Full-Stack · AI Systems**
+**Software Engineer · AI Systems**
 
 I work across frontend, backend, and AI-powered applications. Lately, I've been spending more time with Rust, retrieval systems, and the engineering behind making software work well beyond the happy path.
 
