@@ -1,38 +1,13 @@
-# Hey, I'm Sumeet 👋
+### Hey, I'm Sumeet
 
-**Software Engineer · AI Systems**
+I'm building and exploring multi-agent systems, browser agents, and local-first inference and software architecture. Mostly working in Rust and TypeScript, and usually trying to understand the layers beneath the abstractions.
 
-I work across frontend, backend, and AI-powered applications. Lately, I've been spending more time with Rust, retrieval systems, and the engineering behind making software work well beyond the happy path.
+**Building & exploring**
+- **Model-agnostic browser agent** — a system that gives any agent a fast, cheap way to navigate and interact with the web instead of relying on raw DOMs, accessibility trees, or screenshot loops.
+- **Rust agent harness** — a high-performance, customizable harness built in Rust for running and coordinating multi-agent workflows.
+- **Local-first knowledge workspace** — an early-stage, local-first take on Gemini Notebook with local inference and custom knowledge graphs.
 
-I like understanding how things work under the hood, building things from scratch when it makes sense, and keeping the solution simpler than the problem.
-
-### What I'm interested in
-
-- **Systems engineering** — Rust, async systems, performance, and reliability.
-- **AI systems** — LLM applications, agents, inference, and serving infrastructure.
-- **Retrieval engineering** — hybrid search, knowledge graphs, reranking, and evaluation.
-- **Product engineering** — building practical software with good abstractions and minimal complexity.
-
-### What I'm building
-
-- **Local-first AI knowledge systems** — exploring document intelligence, hybrid retrieval, knowledge graphs, and accurate contextual recall.
-- **Semantic Projection** — making existing websites easier for AI agents to understand and interact with through structured, semantic interfaces.
-- **AI engineering tools** — experimenting with agent harnesses, tool execution, and the infrastructure needed to make AI applications dependable.
-
-### Tech I work with
-
-**Languages:** Rust, TypeScript, JavaScript  
-**Frontend:** React, Next.js, Astro  
-**Backend:** Rust, Node.js, REST APIs  
-**Desktop:** Tauri  
-**AI & Retrieval:** LLMs, RAG, hybrid search, vector search, knowledge graphs, reranking, inference
-
-### Engineering philosophy
-
-I prefer understanding systems over blindly adopting abstractions, measuring results over making claims, and solving the actual problem over building unnecessary complexity.
-
-I’m interested in the entire path from an idea to a working, reliable product — including the systems underneath it.
-
----
-
-*Building, breaking, measuring, and learning.*
+**Focus areas**
+- **Local Inference** — small language models, quantization and memory/hardware constraints, local embeddings, structured outputs, latency tradeoffs, and routing between local and frontier models.
+- **Browser & Multi-Agent Systems** — model-agnostic web interfaces, tool execution, evals, and multi-agent coordination.
+- **Software Architecture** — local-first, offline-capable systems, Rust async runtimes, and keeping abstractions thin.
